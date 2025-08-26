@@ -8,7 +8,7 @@ This repo provides a ROS client library for Zig.
 It's still currently under development, but open to colaborators.
 If you're interested in working on it with me let me know and we can coordinate.
 
-So far there's a simple example of pups subs and timers working in the test project in `src/main.zig`.
+So far there's a simple example of pub subs and timers working in the test project in `src/main.zig`.
 
 This currently works with zig 0.14.0 and ROS Jazzy.
 
